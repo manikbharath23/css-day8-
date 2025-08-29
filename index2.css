@@ -1,0 +1,107 @@
+.container{
+    border :2px solid red;
+    display: flex;
+    flex-wrap:wrap;
+}
+.child{
+width: 350px;
+height: 300px;
+border: solid rgb(36, 223, 67);
+flex-shrink: 0;
+}
+img{
+    width: 100%;
+}
+h3{
+    opacity: 0;
+}
+    .child-1:hover>img{
+        display: none;
+    }
+.child-1:hover>h3{
+opacity:1;
+text-align: center;
+font-size: 40px;
+}
+.child-1:hover{
+    background-color: green;
+}
+.child-2:hover>img{
+display: none;
+}
+.child-2:hover>h3{
+opacity:1;
+text-align: center;
+font-size: 40px;
+}
+.child-2:hover{
+background-color: red;
+}
+.child-3:hover>img{
+display: none;
+}
+.child-3:hover>h3{
+opacity:1;
+text-align: center;
+font-size: 40px;
+}
+.child-3:hover{
+background-color: rgb(212, 92, 92);
+}
+.child-4:hover>img{
+    display: none;
+}
+.child-4:hover>h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 40px;
+}
+.child-4:hover{
+    background-color: rgb(127, 127, 245);
+}
+
+.child-5:hover>img{
+    display: none;
+}
+.child-5:hover>h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 40px;
+}
+.child-5:hover{
+    background-color: rgb(8, 8, 221);
+}
+.child-6:hover>img{
+    display: none;
+}
+.child-6:hover>h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 40px;
+}
+.child-6:hover{
+    background-color: rgba(130, 23, 172, 0.932);
+}
+.child-7:hover>img{
+    display: none;
+}
+.child-7:hover>h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 40px;
+}
+.child-7:hover{
+
+    background-color: blue;
+}
+.child-8:hover>img{
+    display: none;
+}
+.child-8:hover>h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 40px;
+}
+.child-8:hover{
+    background-color: rgb(243, 4, 4);
+}
